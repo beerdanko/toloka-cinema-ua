@@ -1,5 +1,60 @@
 [
   {
+    "id": 257994,
+    "mediatype": "tvshow",
+    "title": "Напівлюдина",
+    "release_year": 2026,
+    "imdb_id": "tt32767294",
+    "description": "Рубен з’являється на весіллі свого відчуженого брата Найлла, стаючи каталізатором переосмислення останніх 40 років їхніх стосунків.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/x4n2SKlmDHzrzb1JmwNMGAugyxg.jpg",
+    "fanart_url": "https://image.tmdb.org/t/p/w1280/ycvotLM16w7XWjpbBtbbo3zV38S.jpg",
+    "seasons": [
+      {
+        "season": 1,
+        "title": "Сезон 1",
+        "coverage_confirmed": false,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "Episode 1",
+            "description": "",
+            "still_url": "https://image.tmdb.org/t/p/w500/9Ju1IBk8dhJPOLaLWOGdMaj6nSd.jpg"
+          },
+          {
+            "episode": 2,
+            "title": "Серія 2",
+            "description": "",
+            "still_url": "https://image.tmdb.org/t/p/w500/x1T41Uo1YsvMPIigQUDJVWAHeMG.jpg"
+          },
+          {
+            "episode": 3,
+            "title": "Серія 3",
+            "description": "",
+            "still_url": "https://image.tmdb.org/t/p/w500/6Y2anfYLBYkSFhzboLEi0aSgoAc.jpg"
+          },
+          {
+            "episode": 4,
+            "title": "Серія 4",
+            "description": "",
+            "still_url": "https://image.tmdb.org/t/p/w500/yebfdTS60ed5YKTZTNXakvLjK0v.jpg"
+          },
+          {
+            "episode": 5,
+            "title": "Серія 5",
+            "description": "",
+            "still_url": "https://image.tmdb.org/t/p/w500/3YZ58SWSdwBrqFqbsZQazbOiTj9.jpg"
+          },
+          {
+            "episode": 6,
+            "title": "Серія 6",
+            "description": "",
+            "still_url": "https://image.tmdb.org/t/p/w500/fYyn10ewmvFPaOfasv3U9OibNA5.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": 276161,
     "mediatype": "tvshow",
     "title": "Дам тобі науку",

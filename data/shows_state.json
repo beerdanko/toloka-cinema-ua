@@ -1,5 +1,22 @@
 {
   "shows": {
+    "tt32767294": {
+      "tmdb_id": 257994,
+      "imdb_id": "tt32767294",
+      "title": "Напівлюдина",
+      "year": 2026,
+      "thread_ids": [
+        696303,
+        696304,
+        696305,
+        696548
+      ],
+      "seasons": {
+        "1": null
+      },
+      "last_update": "2026-12-27T16:07:04+00:00",
+      "initial_order": 16
+    },
     "tt34809853": {
       "tmdb_id": 276161,
       "imdb_id": "tt34809853",
@@ -763,7 +780,8 @@
     "tt2640044": 46518,
     "tt14824792": 201834,
     "tt17632862": 227004,
-    "tt14531842": 47907
+    "tt14531842": 47907,
+    "tt32767294": 257994
   },
   "details_cache": {
     "276161": {
@@ -178696,6 +178714,1167 @@
         }
       },
       "checked": "2026-12-14T00:50:34+00:00"
+    },
+    "257994": {
+      "show": {
+        "adult": false,
+        "backdrop_path": "/ycvotLM16w7XWjpbBtbbo3zV38S.jpg",
+        "created_by": [
+          {
+            "id": 1547839,
+            "credit_id": "667d743d302efc890759200d",
+            "name": "Richard Gadd",
+            "original_name": "Richard Gadd",
+            "gender": 2,
+            "profile_path": "/3McA6R1Wd0Fk86OKjUph9aZM0ih.jpg"
+          }
+        ],
+        "episode_run_time": [],
+        "first_air_date": "2026-04-28",
+        "genres": [
+          {
+            "id": 18,
+            "name": "Драма"
+          }
+        ],
+        "homepage": "https://www.bbc.co.uk/programmes/m002j18t",
+        "id": 257994,
+        "in_production": false,
+        "languages": [
+          "en"
+        ],
+        "last_air_date": "2026-06-02",
+        "last_episode_to_air": {
+          "id": 7127308,
+          "name": "Серія 6",
+          "overview": "",
+          "vote_average": 6.1,
+          "vote_count": 14,
+          "air_date": "2026-06-02",
+          "episode_number": 6,
+          "episode_type": "finale",
+          "production_code": "",
+          "runtime": 68,
+          "season_number": 1,
+          "show_id": 257994,
+          "still_path": "/fYyn10ewmvFPaOfasv3U9OibNA5.jpg"
+        },
+        "name": "Напівлюдина",
+        "next_episode_to_air": null,
+        "networks": [
+          {
+            "id": 4,
+            "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+            "name": "BBC One",
+            "origin_country": "GB"
+          }
+        ],
+        "number_of_episodes": 6,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Half Man",
+        "overview": "Рубен з’являється на весіллі свого відчуженого брата Найлла, стаючи каталізатором переосмислення останніх 40 років їхніх стосунків.",
+        "popularity": 10.4138,
+        "poster_path": "/x4n2SKlmDHzrzb1JmwNMGAugyxg.jpg",
+        "production_companies": [
+          {
+            "id": 168979,
+            "logo_path": null,
+            "name": "Mam Tor Productions",
+            "origin_country": "GB"
+          },
+          {
+            "id": 292377,
+            "logo_path": null,
+            "name": "Thistledown Pictures",
+            "origin_country": "GB"
+          }
+        ],
+        "production_countries": [
+          {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+          }
+        ],
+        "seasons": [
+          {
+            "air_date": "2026-04-28",
+            "episode_count": 6,
+            "id": 400120,
+            "name": "Сезон 1",
+            "overview": "",
+            "poster_path": "/trkH9wvcTUFRqjiu5z7sYItwbDN.jpg",
+            "season_number": 1,
+            "vote_average": 6.5
+          }
+        ],
+        "softcore": false,
+        "spoken_languages": [
+          {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+          }
+        ],
+        "status": "Ended",
+        "tagline": "",
+        "type": "Miniseries",
+        "vote_average": 7.9,
+        "vote_count": 172,
+        "keywords": {
+          "results": [
+            {
+              "name": "brotherhood",
+              "id": 3156
+            },
+            {
+              "name": "stepbrother",
+              "id": 7714
+            },
+            {
+              "name": "in the closet",
+              "id": 11524
+            },
+            {
+              "name": "wedding",
+              "id": 13027
+            },
+            {
+              "name": "gay marriage",
+              "id": 15130
+            },
+            {
+              "name": "incest",
+              "id": 33841
+            },
+            {
+              "name": "ex-con",
+              "id": 156121
+            },
+            {
+              "name": "lgbt",
+              "id": 158718
+            },
+            {
+              "name": "estranged",
+              "id": 190069
+            },
+            {
+              "name": "brother brother relationship",
+              "id": 243959
+            },
+            {
+              "name": "gay theme",
+              "id": 258533
+            },
+            {
+              "name": "brothers",
+              "id": 262325
+            },
+            {
+              "name": "dramatic",
+              "id": 311315
+            },
+            {
+              "name": "violence",
+              "id": 312898
+            },
+            {
+              "name": "stepbrothers' relationship",
+              "id": 352647
+            },
+            {
+              "name": "violent tendencies",
+              "id": 375310
+            }
+          ]
+        }
+      },
+      "checked": "2026-12-27T16:07:04+00:00",
+      "seasons": {
+        "1": {
+          "id": 400120,
+          "_id": "667d7410b9f9917588591c06",
+          "air_date": "2026-04-28",
+          "episodes": [
+            {
+              "air_date": "2026-04-28",
+              "episode_number": 1,
+              "episode_type": "standard",
+              "id": 5964359,
+              "name": "Episode 1",
+              "overview": "",
+              "production_code": "",
+              "runtime": 54,
+              "season_number": 1,
+              "show_id": 257994,
+              "still_path": "/9Ju1IBk8dhJPOLaLWOGdMaj6nSd.jpg",
+              "vote_average": 6.5,
+              "vote_count": 18,
+              "crew": [
+                {
+                  "job": "Director",
+                  "department": "Directing",
+                  "credit_id": "67a3a495aeee5c0e259fea5e",
+                  "adult": false,
+                  "gender": 1,
+                  "id": 2465394,
+                  "known_for_department": "Directing",
+                  "name": "Alexandra Brodski",
+                  "original_name": "Alexandra Brodski",
+                  "popularity": 0.1538,
+                  "profile_path": null
+                },
+                {
+                  "job": "Director of Photography",
+                  "department": "Camera",
+                  "credit_id": "67a3a4a5bd99d6e9a5813b5f",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 564559,
+                  "known_for_department": "Camera",
+                  "name": "Carlos Catalán",
+                  "original_name": "Carlos Catalán",
+                  "popularity": 0.2322,
+                  "profile_path": null
+                },
+                {
+                  "job": "Editor",
+                  "department": "Editing",
+                  "credit_id": "69e0c32d6544775e60af97fd",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2307714,
+                  "known_for_department": "Editing",
+                  "name": "Ben McKinstrie",
+                  "original_name": "Ben McKinstrie",
+                  "popularity": 0.0257,
+                  "profile_path": null
+                },
+                {
+                  "job": "Writer",
+                  "department": "Writing",
+                  "credit_id": "69eb2137292b674dedb4df97",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1547839,
+                  "known_for_department": "Acting",
+                  "name": "Richard Gadd",
+                  "original_name": "Richard Gadd",
+                  "popularity": 1.2021,
+                  "profile_path": "/3McA6R1Wd0Fk86OKjUph9aZM0ih.jpg"
+                },
+                {
+                  "job": "First Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0ecd0b6bf23858356ac9",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2453597,
+                  "known_for_department": "Directing",
+                  "name": "Matthew Cooper",
+                  "original_name": "Matthew Cooper",
+                  "popularity": 0.0389,
+                  "profile_path": null
+                },
+                {
+                  "job": "Second Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0edc0bbbbf738b0fc32d",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3246117,
+                  "known_for_department": "Directing",
+                  "name": "Harry Medland",
+                  "original_name": "Harry Medland",
+                  "popularity": 0.1927,
+                  "profile_path": null
+                }
+              ],
+              "guest_stars": [
+                {
+                  "character": "Young Gus",
+                  "credit_id": "69eb22379145bcad5f14fe8b",
+                  "order": 500,
+                  "adult": false,
+                  "gender": 0,
+                  "id": 5158807,
+                  "known_for_department": "Acting",
+                  "name": "Piers Ewart",
+                  "original_name": "Piers Ewart",
+                  "popularity": 0.171,
+                  "profile_path": "/im2FBY6ZU0qKN78NvywLR8kafPN.jpg"
+                },
+                {
+                  "character": "Drew",
+                  "credit_id": "69eb224ac05c00fab5b4dfdc",
+                  "order": 501,
+                  "adult": false,
+                  "gender": 0,
+                  "id": 6164659,
+                  "known_for_department": "Acting",
+                  "name": "Calum Manchip",
+                  "original_name": "Calum Manchip",
+                  "popularity": 0.0458,
+                  "profile_path": "/AfWOCp9PCzztala1jDY0OyFYfDH.jpg"
+                },
+                {
+                  "character": "John",
+                  "credit_id": "69eb2254b724addfa717c5bb",
+                  "order": 502,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1757668,
+                  "known_for_department": "Acting",
+                  "name": "Scot Greenan",
+                  "original_name": "Scot Greenan",
+                  "popularity": 1.2376,
+                  "profile_path": "/gwq6o2Thka8nDdWaF7yZxu15Lfp.jpg"
+                },
+                {
+                  "character": "Mr. Jenkins",
+                  "credit_id": "69eb22648512be5feb93565d",
+                  "order": 503,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2258,
+                  "known_for_department": "Acting",
+                  "name": "Stuart McQuarrie",
+                  "original_name": "Stuart McQuarrie",
+                  "popularity": 0.7692,
+                  "profile_path": "/uK7JmNrNrHUvueKyIvNrN1SlHKO.jpg"
+                },
+                {
+                  "character": "Murray",
+                  "credit_id": "69eb227e984d64272914fe22",
+                  "order": 504,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1840,
+                  "known_for_department": "Acting",
+                  "name": "Gordon Brown",
+                  "original_name": "Gordon Brown",
+                  "popularity": 0.8196,
+                  "profile_path": "/tKnkIuEUr2U4MKtm0opQUfkv7q.jpg"
+                },
+                {
+                  "character": "Young Mona",
+                  "credit_id": "69eb228bab25fda2266b0f1f",
+                  "order": 505,
+                  "adult": false,
+                  "gender": 0,
+                  "id": 6164661,
+                  "known_for_department": "Acting",
+                  "name": "Charlotte Blackwood",
+                  "original_name": "Charlotte Blackwood",
+                  "popularity": 0.1987,
+                  "profile_path": "/lt2wYVyPmzhbCY5Pby6ZoIAZ3Mn.jpg"
+                },
+                {
+                  "character": "Maura",
+                  "credit_id": "6a1ee018a8c5a06dfa8a0014",
+                  "order": 514,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 2393431,
+                  "known_for_department": "Acting",
+                  "name": "Marianne McIvor",
+                  "original_name": "Marianne McIvor",
+                  "popularity": 0.2996,
+                  "profile_path": "/tLfZN9gKcOq1MbG9qLrFbq85RNj.jpg"
+                },
+                {
+                  "character": "Young Ruben",
+                  "credit_id": "6a1ee2bc4d618b29648a010b",
+                  "order": 515,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3765540,
+                  "known_for_department": "Acting",
+                  "name": "Стюарт Кемпбелл",
+                  "original_name": "Stuart Campbell",
+                  "popularity": 1.3984,
+                  "profile_path": "/tHfoXNuaIr7T0CvM6l55NTr40Ay.jpg"
+                },
+                {
+                  "character": "Young Niall",
+                  "credit_id": "6a1ee2d76c80017cb0266247",
+                  "order": 516,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3709361,
+                  "known_for_department": "Acting",
+                  "name": "Mitchell Robertson",
+                  "original_name": "Mitchell Robertson",
+                  "popularity": 0.6947,
+                  "profile_path": "/cytCg0KwhbODE1ZZ9jJzvNq49b2.jpg"
+                }
+              ]
+            },
+            {
+              "air_date": "2026-05-05",
+              "episode_number": 2,
+              "episode_type": "standard",
+              "id": 7127304,
+              "name": "Серія 2",
+              "overview": "",
+              "production_code": "",
+              "runtime": 60,
+              "season_number": 1,
+              "show_id": 257994,
+              "still_path": "/x1T41Uo1YsvMPIigQUDJVWAHeMG.jpg",
+              "vote_average": 6.8,
+              "vote_count": 20,
+              "crew": [
+                {
+                  "job": "Director",
+                  "department": "Directing",
+                  "credit_id": "67a3a495aeee5c0e259fea5e",
+                  "adult": false,
+                  "gender": 1,
+                  "id": 2465394,
+                  "known_for_department": "Directing",
+                  "name": "Alexandra Brodski",
+                  "original_name": "Alexandra Brodski",
+                  "popularity": 0.1538,
+                  "profile_path": null
+                },
+                {
+                  "job": "Writer",
+                  "department": "Writing",
+                  "credit_id": "69eb2137292b674dedb4df97",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1547839,
+                  "known_for_department": "Acting",
+                  "name": "Richard Gadd",
+                  "original_name": "Richard Gadd",
+                  "popularity": 1.2021,
+                  "profile_path": "/3McA6R1Wd0Fk86OKjUph9aZM0ih.jpg"
+                },
+                {
+                  "job": "First Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0ecd0b6bf23858356ac9",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2453597,
+                  "known_for_department": "Directing",
+                  "name": "Matthew Cooper",
+                  "original_name": "Matthew Cooper",
+                  "popularity": 0.0389,
+                  "profile_path": null
+                },
+                {
+                  "job": "Second Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0edc0bbbbf738b0fc32d",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3246117,
+                  "known_for_department": "Directing",
+                  "name": "Harry Medland",
+                  "original_name": "Harry Medland",
+                  "popularity": 0.1927,
+                  "profile_path": null
+                }
+              ],
+              "guest_stars": [
+                {
+                  "character": "Young Joanna",
+                  "credit_id": "69f43280f45f85ad402372aa",
+                  "order": 506,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 3994393,
+                  "known_for_department": "Acting",
+                  "name": "Julie Cullen",
+                  "original_name": "Julie Cullen",
+                  "popularity": 0.1602,
+                  "profile_path": null
+                },
+                {
+                  "character": "Celeste",
+                  "credit_id": "69f432c0a2b999f8abe7cf46",
+                  "order": 507,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 2496534,
+                  "known_for_department": "Acting",
+                  "name": "Philippine Velge",
+                  "original_name": "Philippine Velge",
+                  "popularity": 1.1285,
+                  "profile_path": "/gqTkAEIlcDisOnfuyusqZtBb1IG.jpg"
+                },
+                {
+                  "character": "Young Alby",
+                  "credit_id": "69f432fa6568934110d58931",
+                  "order": 508,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3433933,
+                  "known_for_department": "Acting",
+                  "name": "Bilal Hasna",
+                  "original_name": "Bilal Hasna",
+                  "popularity": 1.0683,
+                  "profile_path": "/4Iv2G2tKWvv8BEAcJ9AU75jpG2L.jpg"
+                },
+                {
+                  "character": "Alby",
+                  "credit_id": "69f4334fe53816800cf7df85",
+                  "order": 509,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1476385,
+                  "known_for_department": "Acting",
+                  "name": "Charlie de Melo",
+                  "original_name": "Charlie de Melo",
+                  "popularity": 1.1703,
+                  "profile_path": "/o8VFWRzuhNlsUROiq4F1XLIlnTK.jpg"
+                },
+                {
+                  "character": "Vicaire",
+                  "credit_id": "69f86e244c670b81dfa0ade7",
+                  "order": 510,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1786511,
+                  "known_for_department": "Acting",
+                  "name": "Tony Cownie",
+                  "original_name": "Tony Cownie",
+                  "popularity": 0.2287,
+                  "profile_path": "/fWE3bmprqhyFgEfLyEIyjzjWbwK.jpg"
+                },
+                {
+                  "character": "Ava",
+                  "credit_id": "6a1cca209d54c46a0f988767",
+                  "order": 511,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 1214525,
+                  "known_for_department": "Acting",
+                  "name": "Anjli Mohindra",
+                  "original_name": "Anjli Mohindra",
+                  "popularity": 1.0328,
+                  "profile_path": "/bUmLmifwwItfVP5bS6JbxISkwWR.jpg"
+                },
+                {
+                  "character": "Young Ruben",
+                  "credit_id": "6a1ee2bc4d618b29648a010b",
+                  "order": 515,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3765540,
+                  "known_for_department": "Acting",
+                  "name": "Стюарт Кемпбелл",
+                  "original_name": "Stuart Campbell",
+                  "popularity": 1.3984,
+                  "profile_path": "/tHfoXNuaIr7T0CvM6l55NTr40Ay.jpg"
+                },
+                {
+                  "character": "Young Niall",
+                  "credit_id": "6a1ee2d76c80017cb0266247",
+                  "order": 516,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3709361,
+                  "known_for_department": "Acting",
+                  "name": "Mitchell Robertson",
+                  "original_name": "Mitchell Robertson",
+                  "popularity": 0.6947,
+                  "profile_path": "/cytCg0KwhbODE1ZZ9jJzvNq49b2.jpg"
+                },
+                {
+                  "character": "Gus",
+                  "credit_id": "6a1ee36e7068253ddea08ba6",
+                  "order": 517,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1694984,
+                  "known_for_department": "Acting",
+                  "name": "Sandy Batchelor",
+                  "original_name": "Sandy Batchelor",
+                  "popularity": 0.4107,
+                  "profile_path": "/8EhALIbWq6LGba8vz3eNKj0ZeBF.jpg"
+                }
+              ]
+            },
+            {
+              "air_date": "2026-05-12",
+              "episode_number": 3,
+              "episode_type": "standard",
+              "id": 7127305,
+              "name": "Серія 3",
+              "overview": "",
+              "production_code": "",
+              "runtime": 55,
+              "season_number": 1,
+              "show_id": 257994,
+              "still_path": "/6Y2anfYLBYkSFhzboLEi0aSgoAc.jpg",
+              "vote_average": 6.5,
+              "vote_count": 18,
+              "crew": [
+                {
+                  "job": "Director",
+                  "department": "Directing",
+                  "credit_id": "67a3a495aeee5c0e259fea5e",
+                  "adult": false,
+                  "gender": 1,
+                  "id": 2465394,
+                  "known_for_department": "Directing",
+                  "name": "Alexandra Brodski",
+                  "original_name": "Alexandra Brodski",
+                  "popularity": 0.1538,
+                  "profile_path": null
+                },
+                {
+                  "job": "Editor",
+                  "department": "Editing",
+                  "credit_id": "69e0c32d6544775e60af97fd",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2307714,
+                  "known_for_department": "Editing",
+                  "name": "Ben McKinstrie",
+                  "original_name": "Ben McKinstrie",
+                  "popularity": 0.0257,
+                  "profile_path": null
+                },
+                {
+                  "job": "Writer",
+                  "department": "Writing",
+                  "credit_id": "69eb2137292b674dedb4df97",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1547839,
+                  "known_for_department": "Acting",
+                  "name": "Richard Gadd",
+                  "original_name": "Richard Gadd",
+                  "popularity": 1.2021,
+                  "profile_path": "/3McA6R1Wd0Fk86OKjUph9aZM0ih.jpg"
+                },
+                {
+                  "job": "First Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0ecd0b6bf23858356ac9",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2453597,
+                  "known_for_department": "Directing",
+                  "name": "Matthew Cooper",
+                  "original_name": "Matthew Cooper",
+                  "popularity": 0.0389,
+                  "profile_path": null
+                },
+                {
+                  "job": "Second Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0edc0bbbbf738b0fc32d",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3246117,
+                  "known_for_department": "Directing",
+                  "name": "Harry Medland",
+                  "original_name": "Harry Medland",
+                  "popularity": 0.1927,
+                  "profile_path": null
+                }
+              ],
+              "guest_stars": [
+                {
+                  "character": "Young Joanna",
+                  "credit_id": "69f43280f45f85ad402372aa",
+                  "order": 506,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 3994393,
+                  "known_for_department": "Acting",
+                  "name": "Julie Cullen",
+                  "original_name": "Julie Cullen",
+                  "popularity": 0.1602,
+                  "profile_path": null
+                },
+                {
+                  "character": "Young Alby",
+                  "credit_id": "69f432fa6568934110d58931",
+                  "order": 508,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3433933,
+                  "known_for_department": "Acting",
+                  "name": "Bilal Hasna",
+                  "original_name": "Bilal Hasna",
+                  "popularity": 1.0683,
+                  "profile_path": "/4Iv2G2tKWvv8BEAcJ9AU75jpG2L.jpg"
+                },
+                {
+                  "character": "Alby",
+                  "credit_id": "69f4334fe53816800cf7df85",
+                  "order": 509,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1476385,
+                  "known_for_department": "Acting",
+                  "name": "Charlie de Melo",
+                  "original_name": "Charlie de Melo",
+                  "popularity": 1.1703,
+                  "profile_path": "/o8VFWRzuhNlsUROiq4F1XLIlnTK.jpg"
+                },
+                {
+                  "character": "Ava",
+                  "credit_id": "6a1cca209d54c46a0f988767",
+                  "order": 511,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 1214525,
+                  "known_for_department": "Acting",
+                  "name": "Anjli Mohindra",
+                  "original_name": "Anjli Mohindra",
+                  "popularity": 1.0328,
+                  "profile_path": "/bUmLmifwwItfVP5bS6JbxISkwWR.jpg"
+                },
+                {
+                  "character": "Maura",
+                  "credit_id": "6a1ee018a8c5a06dfa8a0014",
+                  "order": 514,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 2393431,
+                  "known_for_department": "Acting",
+                  "name": "Marianne McIvor",
+                  "original_name": "Marianne McIvor",
+                  "popularity": 0.2996,
+                  "profile_path": "/tLfZN9gKcOq1MbG9qLrFbq85RNj.jpg"
+                },
+                {
+                  "character": "Young Ruben",
+                  "credit_id": "6a1ee2bc4d618b29648a010b",
+                  "order": 515,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3765540,
+                  "known_for_department": "Acting",
+                  "name": "Стюарт Кемпбелл",
+                  "original_name": "Stuart Campbell",
+                  "popularity": 1.3984,
+                  "profile_path": "/tHfoXNuaIr7T0CvM6l55NTr40Ay.jpg"
+                },
+                {
+                  "character": "Young Niall",
+                  "credit_id": "6a1ee2d76c80017cb0266247",
+                  "order": 516,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3709361,
+                  "known_for_department": "Acting",
+                  "name": "Mitchell Robertson",
+                  "original_name": "Mitchell Robertson",
+                  "popularity": 0.6947,
+                  "profile_path": "/cytCg0KwhbODE1ZZ9jJzvNq49b2.jpg"
+                },
+                {
+                  "character": "Gus",
+                  "credit_id": "6a1ee36e7068253ddea08ba6",
+                  "order": 517,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1694984,
+                  "known_for_department": "Acting",
+                  "name": "Sandy Batchelor",
+                  "original_name": "Sandy Batchelor",
+                  "popularity": 0.4107,
+                  "profile_path": "/8EhALIbWq6LGba8vz3eNKj0ZeBF.jpg"
+                }
+              ]
+            },
+            {
+              "air_date": "2026-05-19",
+              "episode_number": 4,
+              "episode_type": "standard",
+              "id": 7127306,
+              "name": "Серія 4",
+              "overview": "",
+              "production_code": "",
+              "runtime": 65,
+              "season_number": 1,
+              "show_id": 257994,
+              "still_path": "/yebfdTS60ed5YKTZTNXakvLjK0v.jpg",
+              "vote_average": 6.9,
+              "vote_count": 18,
+              "crew": [
+                {
+                  "job": "Writer",
+                  "department": "Writing",
+                  "credit_id": "69eb2137292b674dedb4df97",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1547839,
+                  "known_for_department": "Acting",
+                  "name": "Richard Gadd",
+                  "original_name": "Richard Gadd",
+                  "popularity": 1.2021,
+                  "profile_path": "/3McA6R1Wd0Fk86OKjUph9aZM0ih.jpg"
+                },
+                {
+                  "job": "Director",
+                  "department": "Directing",
+                  "credit_id": "69f4007105cc6c7744e7cee4",
+                  "adult": false,
+                  "gender": 0,
+                  "id": 1377737,
+                  "known_for_department": "Directing",
+                  "name": "Eshref Reybrouck",
+                  "original_name": "Eshref Reybrouck",
+                  "popularity": 0.131,
+                  "profile_path": null
+                },
+                {
+                  "job": "First Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0e9ec2837caa8e356b57",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2233984,
+                  "known_for_department": "Directing",
+                  "name": "Morris Milne",
+                  "original_name": "Morris Milne",
+                  "popularity": 0.1077,
+                  "profile_path": null
+                },
+                {
+                  "job": "Second Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0edc0bbbbf738b0fc32d",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3246117,
+                  "known_for_department": "Directing",
+                  "name": "Harry Medland",
+                  "original_name": "Harry Medland",
+                  "popularity": 0.1927,
+                  "profile_path": null
+                }
+              ],
+              "guest_stars": [
+                {
+                  "character": "Alby",
+                  "credit_id": "69f4334fe53816800cf7df85",
+                  "order": 509,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1476385,
+                  "known_for_department": "Acting",
+                  "name": "Charlie de Melo",
+                  "original_name": "Charlie de Melo",
+                  "popularity": 1.1703,
+                  "profile_path": "/o8VFWRzuhNlsUROiq4F1XLIlnTK.jpg"
+                },
+                {
+                  "character": "Ava",
+                  "credit_id": "6a1cca209d54c46a0f988767",
+                  "order": 511,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 1214525,
+                  "known_for_department": "Acting",
+                  "name": "Anjli Mohindra",
+                  "original_name": "Anjli Mohindra",
+                  "popularity": 1.0328,
+                  "profile_path": "/bUmLmifwwItfVP5bS6JbxISkwWR.jpg"
+                },
+                {
+                  "character": "Joanna",
+                  "credit_id": "6a1edf799154c6dbf39f21ea",
+                  "order": 512,
+                  "adult": false,
+                  "gender": 0,
+                  "id": 6258532,
+                  "known_for_department": "Acting",
+                  "name": "Kate Robson-Stuart",
+                  "original_name": "Kate Robson-Stuart",
+                  "popularity": 0.0404,
+                  "profile_path": null
+                },
+                {
+                  "character": "Mona",
+                  "credit_id": "6a1edfa12b782e7795e48b1b",
+                  "order": 513,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 121721,
+                  "known_for_department": "Acting",
+                  "name": "Amy Manson",
+                  "original_name": "Amy Manson",
+                  "popularity": 1.71,
+                  "profile_path": "/huSqrorhvHNS0BRQOTMtgSvaROe.jpg"
+                },
+                {
+                  "character": "Maura",
+                  "credit_id": "6a1ee018a8c5a06dfa8a0014",
+                  "order": 514,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 2393431,
+                  "known_for_department": "Acting",
+                  "name": "Marianne McIvor",
+                  "original_name": "Marianne McIvor",
+                  "popularity": 0.2996,
+                  "profile_path": "/tLfZN9gKcOq1MbG9qLrFbq85RNj.jpg"
+                },
+                {
+                  "character": "Gus",
+                  "credit_id": "6a1ee36e7068253ddea08ba6",
+                  "order": 517,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1694984,
+                  "known_for_department": "Acting",
+                  "name": "Sandy Batchelor",
+                  "original_name": "Sandy Batchelor",
+                  "popularity": 0.4107,
+                  "profile_path": "/8EhALIbWq6LGba8vz3eNKj0ZeBF.jpg"
+                }
+              ]
+            },
+            {
+              "air_date": "2026-05-26",
+              "episode_number": 5,
+              "episode_type": "standard",
+              "id": 7127307,
+              "name": "Серія 5",
+              "overview": "",
+              "production_code": "",
+              "runtime": 66,
+              "season_number": 1,
+              "show_id": 257994,
+              "still_path": "/3YZ58SWSdwBrqFqbsZQazbOiTj9.jpg",
+              "vote_average": 6.1,
+              "vote_count": 15,
+              "crew": [
+                {
+                  "job": "Writer",
+                  "department": "Writing",
+                  "credit_id": "69eb2137292b674dedb4df97",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1547839,
+                  "known_for_department": "Acting",
+                  "name": "Richard Gadd",
+                  "original_name": "Richard Gadd",
+                  "popularity": 1.2021,
+                  "profile_path": "/3McA6R1Wd0Fk86OKjUph9aZM0ih.jpg"
+                },
+                {
+                  "job": "Director",
+                  "department": "Directing",
+                  "credit_id": "69f4007105cc6c7744e7cee4",
+                  "adult": false,
+                  "gender": 0,
+                  "id": 1377737,
+                  "known_for_department": "Directing",
+                  "name": "Eshref Reybrouck",
+                  "original_name": "Eshref Reybrouck",
+                  "popularity": 0.131,
+                  "profile_path": null
+                },
+                {
+                  "job": "First Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0e9ec2837caa8e356b57",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2233984,
+                  "known_for_department": "Directing",
+                  "name": "Morris Milne",
+                  "original_name": "Morris Milne",
+                  "popularity": 0.1077,
+                  "profile_path": null
+                },
+                {
+                  "job": "Second Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0edc0bbbbf738b0fc32d",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3246117,
+                  "known_for_department": "Directing",
+                  "name": "Harry Medland",
+                  "original_name": "Harry Medland",
+                  "popularity": 0.1927,
+                  "profile_path": null
+                }
+              ],
+              "guest_stars": [
+                {
+                  "character": "Alby",
+                  "credit_id": "69f4334fe53816800cf7df85",
+                  "order": 509,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1476385,
+                  "known_for_department": "Acting",
+                  "name": "Charlie de Melo",
+                  "original_name": "Charlie de Melo",
+                  "popularity": 1.1703,
+                  "profile_path": "/o8VFWRzuhNlsUROiq4F1XLIlnTK.jpg"
+                },
+                {
+                  "character": "Ava",
+                  "credit_id": "6a1cca209d54c46a0f988767",
+                  "order": 511,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 1214525,
+                  "known_for_department": "Acting",
+                  "name": "Anjli Mohindra",
+                  "original_name": "Anjli Mohindra",
+                  "popularity": 1.0328,
+                  "profile_path": "/bUmLmifwwItfVP5bS6JbxISkwWR.jpg"
+                },
+                {
+                  "character": "Mona",
+                  "credit_id": "6a1edfa12b782e7795e48b1b",
+                  "order": 513,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 121721,
+                  "known_for_department": "Acting",
+                  "name": "Amy Manson",
+                  "original_name": "Amy Manson",
+                  "popularity": 1.71,
+                  "profile_path": "/huSqrorhvHNS0BRQOTMtgSvaROe.jpg"
+                }
+              ]
+            },
+            {
+              "air_date": "2026-06-02",
+              "episode_number": 6,
+              "episode_type": "finale",
+              "id": 7127308,
+              "name": "Серія 6",
+              "overview": "",
+              "production_code": "",
+              "runtime": 68,
+              "season_number": 1,
+              "show_id": 257994,
+              "still_path": "/fYyn10ewmvFPaOfasv3U9OibNA5.jpg",
+              "vote_average": 6.1,
+              "vote_count": 14,
+              "crew": [
+                {
+                  "job": "Writer",
+                  "department": "Writing",
+                  "credit_id": "69eb2137292b674dedb4df97",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1547839,
+                  "known_for_department": "Acting",
+                  "name": "Richard Gadd",
+                  "original_name": "Richard Gadd",
+                  "popularity": 1.2021,
+                  "profile_path": "/3McA6R1Wd0Fk86OKjUph9aZM0ih.jpg"
+                },
+                {
+                  "job": "Director",
+                  "department": "Directing",
+                  "credit_id": "69f4007105cc6c7744e7cee4",
+                  "adult": false,
+                  "gender": 0,
+                  "id": 1377737,
+                  "known_for_department": "Directing",
+                  "name": "Eshref Reybrouck",
+                  "original_name": "Eshref Reybrouck",
+                  "popularity": 0.131,
+                  "profile_path": null
+                },
+                {
+                  "job": "First Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0e9ec2837caa8e356b57",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 2233984,
+                  "known_for_department": "Directing",
+                  "name": "Morris Milne",
+                  "original_name": "Morris Milne",
+                  "popularity": 0.1077,
+                  "profile_path": null
+                },
+                {
+                  "job": "Second Assistant Director",
+                  "department": "Directing",
+                  "credit_id": "6b1a0edc0bbbbf738b0fc32d",
+                  "adult": false,
+                  "gender": 2,
+                  "id": 3246117,
+                  "known_for_department": "Directing",
+                  "name": "Harry Medland",
+                  "original_name": "Harry Medland",
+                  "popularity": 0.1927,
+                  "profile_path": null
+                }
+              ],
+              "guest_stars": [
+                {
+                  "character": "Alby",
+                  "credit_id": "69f4334fe53816800cf7df85",
+                  "order": 509,
+                  "adult": false,
+                  "gender": 2,
+                  "id": 1476385,
+                  "known_for_department": "Acting",
+                  "name": "Charlie de Melo",
+                  "original_name": "Charlie de Melo",
+                  "popularity": 1.1703,
+                  "profile_path": "/o8VFWRzuhNlsUROiq4F1XLIlnTK.jpg"
+                },
+                {
+                  "character": "Mona",
+                  "credit_id": "6a1edfa12b782e7795e48b1b",
+                  "order": 513,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 121721,
+                  "known_for_department": "Acting",
+                  "name": "Amy Manson",
+                  "original_name": "Amy Manson",
+                  "popularity": 1.71,
+                  "profile_path": "/huSqrorhvHNS0BRQOTMtgSvaROe.jpg"
+                },
+                {
+                  "character": "Maura",
+                  "credit_id": "6a1ee018a8c5a06dfa8a0014",
+                  "order": 514,
+                  "adult": false,
+                  "gender": 1,
+                  "id": 2393431,
+                  "known_for_department": "Acting",
+                  "name": "Marianne McIvor",
+                  "original_name": "Marianne McIvor",
+                  "popularity": 0.2996,
+                  "profile_path": "/tLfZN9gKcOq1MbG9qLrFbq85RNj.jpg"
+                }
+              ]
+            }
+          ],
+          "name": "Сезон 1",
+          "networks": [
+            {
+              "id": 4,
+              "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+              "name": "BBC One",
+              "origin_country": "GB"
+            }
+          ],
+          "overview": "",
+          "poster_path": "/trkH9wvcTUFRqjiu5z7sYItwbDN.jpg",
+          "season_number": 1,
+          "vote_average": 6.5
+        }
+      }
     }
   }
 }
